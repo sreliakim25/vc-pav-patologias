@@ -33,7 +33,7 @@
       "nome": "Preparação",
       "status": "em_andamento",
       "inicio_previsto": "2026-10-20",
-      "fim_previsto": "2026-12-23",
+      "fim_previsto": "2026-12-18",
       "inicio_real": "2026-10-19",
       "fim_real": null,
       "documento": "docs/fases/fase-0-preparacao.md",
@@ -109,8 +109,8 @@
       "id": 1,
       "nome": "Filmagens e vistoria",
       "status": "pendente",
-      "inicio_previsto": "2026-12-24",
-      "fim_previsto": "2027-01-13",
+      "inicio_previsto": "2027-01-04",
+      "fim_previsto": "2027-01-24",
       "inicio_real": null,
       "fim_real": null,
       "documento": "docs/fases/fase-1-filmagens-vistoria.md",
@@ -186,8 +186,8 @@
       "id": 2,
       "nome": "Rotulagem e dataset v1",
       "status": "pendente",
-      "inicio_previsto": "2027-01-14",
-      "fim_previsto": "2027-02-10",
+      "inicio_previsto": "2027-01-25",
+      "fim_previsto": "2027-02-21",
       "inicio_real": null,
       "fim_real": null,
       "documento": "docs/fases/fase-2-rotulagem-dataset.md",
@@ -256,8 +256,8 @@
       "id": 3,
       "nome": "Treino",
       "status": "pendente",
-      "inicio_previsto": "2027-02-11",
-      "fim_previsto": "2027-03-10",
+      "inicio_previsto": "2027-02-22",
+      "fim_previsto": "2027-03-21",
       "inicio_real": null,
       "fim_real": null,
       "documento": "docs/fases/fase-3-treino.md",
@@ -311,8 +311,8 @@
       "id": 4,
       "nome": "Pós-treino",
       "status": "pendente",
-      "inicio_previsto": "2027-03-11",
-      "fim_previsto": "2027-04-07",
+      "inicio_previsto": "2027-03-22",
+      "fim_previsto": "2027-04-18",
       "inicio_real": null,
       "fim_real": null,
       "documento": "docs/fases/fase-4-pos-treino.md",
@@ -395,8 +395,8 @@
       "id": 5,
       "nome": "Piloto em obra real",
       "status": "pendente",
-      "inicio_previsto": "2027-04-08",
-      "fim_previsto": "2027-06-02",
+      "inicio_previsto": "2027-04-19",
+      "fim_previsto": "2027-06-13",
       "inicio_real": null,
       "fim_real": null,
       "documento": "docs/fases/fase-5-piloto-obra.md",
@@ -454,8 +454,8 @@
       "id": 6,
       "nome": "Evolução e escala",
       "status": "pendente",
-      "inicio_previsto": "2027-06-03",
-      "fim_previsto": "2027-12-01",
+      "inicio_previsto": "2027-06-14",
+      "fim_previsto": "2027-12-12",
       "inicio_real": null,
       "fim_real": null,
       "documento": "docs/fases/fase-6-evolucao-escala.md",
@@ -506,8 +506,8 @@
       "id": 7,
       "nome": "Gêmeo digital geolocalizado",
       "status": "pendente",
-      "inicio_previsto": "2027-12-02",
-      "fim_previsto": "2028-06-20",
+      "inicio_previsto": "2027-12-13",
+      "fim_previsto": "2028-07-01",
       "inicio_real": null,
       "fim_real": null,
       "documento": "docs/fases/fase-7-gemeo-digital.md",
@@ -678,9 +678,9 @@
       ],
       "coluna": "fazendo",
       "responsavel": "redator-artigo",
-      "prazo": "2026-12-23",
+      "prazo": "2026-12-18",
       "bloqueada": false,
-      "nota": "Protocolo de coleta planejado registrado em 2026-10-20; falta registrar altura e ângulo da câmera, foto do kit, ruas e teste (F0-03 a F0-06) Direcionamento 2026-12-10: registrar no diário o método fechado na Fase 0 (guia v2.1, ASTM, decisões da moto)."
+      "nota": "Protocolo de coleta planejado registrado em 2026-10-20; falta registrar altura e ângulo da câmera, foto do kit, ruas e teste (F0-03 a F0-06) Prazo ajustado para 18/12 (recesso de 19/12 a 03/01). Direcionamento 2026-12-10: registrar no diário o método fechado na Fase 0 (guia v2.1, ASTM, decisões da moto)."
     },
     {
       "id": "F0-11",
@@ -704,7 +704,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "coleta-campo",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -717,7 +717,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -730,7 +730,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -743,7 +743,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -756,7 +756,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -769,7 +769,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -782,7 +782,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -795,7 +795,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Segundo avaliador",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -808,7 +808,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "coleta-campo",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -821,7 +821,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "coleta-campo",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -834,7 +834,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "coleta-campo",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -847,7 +847,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "redator-artigo",
-      "prazo": "2027-01-13",
+      "prazo": "2027-01-24",
       "bloqueada": false,
       "nota": ""
     },
@@ -861,7 +861,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "rotulagem-dataset",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -874,7 +874,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "rotulagem-dataset",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -887,7 +887,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -900,7 +900,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -913,7 +913,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "rotulagem-dataset",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -926,7 +926,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Revisor + rotulagem-dataset",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -939,7 +939,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "rotulagem-dataset",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -952,7 +952,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "rotulagem-dataset",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -965,7 +965,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "redator-artigo",
-      "prazo": "2027-02-10",
+      "prazo": "2027-02-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -978,7 +978,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "treino-modelos",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -991,7 +991,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "treino-modelos",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -1004,7 +1004,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "treino-modelos",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -1017,7 +1017,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "treino-modelos",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -1030,7 +1030,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "treino-modelos",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -1043,7 +1043,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "treino-modelos",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -1056,7 +1056,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "treino-modelos + redator-artigo",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -1069,7 +1069,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "redator-artigo",
-      "prazo": "2027-03-10",
+      "prazo": "2027-03-21",
       "bloqueada": false,
       "nota": ""
     },
@@ -1082,7 +1082,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1095,7 +1095,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "rotulagem-dataset + treino-modelos",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1108,7 +1108,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1121,7 +1121,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1134,7 +1134,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1147,7 +1147,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1160,7 +1160,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1173,7 +1173,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1186,7 +1186,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1199,7 +1199,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "redator-artigo",
-      "prazo": "2027-04-07",
+      "prazo": "2027-04-18",
       "bloqueada": false,
       "nota": ""
     },
@@ -1212,7 +1212,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1225,7 +1225,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "seguranca-supabase",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1238,7 +1238,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1251,7 +1251,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "piloto-painel",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1264,7 +1264,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "piloto-painel",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1277,7 +1277,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "piloto-painel",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1290,7 +1290,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "piloto-painel",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1303,7 +1303,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1316,7 +1316,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "redator-artigo",
-      "prazo": "2027-06-02",
+      "prazo": "2027-06-13",
       "bloqueada": false,
       "nota": ""
     },
@@ -1342,7 +1342,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "evolucao-escala",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1355,7 +1355,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "evolucao-escala + treino-modelos",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1368,7 +1368,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim + rotulagem-dataset",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1381,7 +1381,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "evolucao-escala",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1394,7 +1394,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim + evolucao-escala",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1407,7 +1407,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1420,7 +1420,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "pos-treino-medicao",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1433,7 +1433,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "evolucao-escala + redator-artigo",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1446,7 +1446,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "evolucao-escala",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1459,7 +1459,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "evolucao-escala",
-      "prazo": "2027-12-01",
+      "prazo": "2027-12-12",
       "bloqueada": false,
       "nota": ""
     },
@@ -1472,7 +1472,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1485,7 +1485,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1498,7 +1498,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1511,7 +1511,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital + seguranca-supabase",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1524,7 +1524,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1537,7 +1537,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1550,7 +1550,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1563,7 +1563,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1576,7 +1576,7 @@
       ],
       "coluna": "backlog",
       "responsavel": "Eliakim + gemeo-digital",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     },
@@ -1589,13 +1589,17 @@
       ],
       "coluna": "backlog",
       "responsavel": "redator-artigo",
-      "prazo": "2028-06-20",
+      "prazo": "2028-07-01",
       "bloqueada": false,
       "nota": ""
     }
   ],
   "ruas": [],
   "historico": [
+    {
+      "data": "2026-12-10",
+      "evento": "Recesso de 19/12 a 03/01 fora do cronograma: Fase 0 termina em 18/12/2026; Fase 1 vai de 04/01 a 24/01/2027; fases 2 a 7 deslocadas mais 11 dias (fim do projeto: 01/07/2028)."
+    },
     {
       "data": "2026-12-10",
       "evento": "Replanejamento: Fase 0 vencida desde 02/11; novo fim em 23/12/2026 e fases 1 a 7 deslocadas 51 dias (Fase 1: 24/12 a 13/01/2027; fim do projeto: 20/06/2028). Prazos de F0-03, F0-05, F0-06, F0-07, F0-09 e F0-10 refeitos com direcionamento na nota; caminho crítico: ruas, kit montado, teste de 10 min e autorização."
