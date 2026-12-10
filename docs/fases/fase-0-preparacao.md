@@ -44,19 +44,24 @@ O artigo de referência (Freitas et al., 2024) mostrou que a **forma de coletar 
 
 ### Passo 3. Montar o kit
 
-| Item | Uso | Observação |
+Coleta de moto (Titan 160) com iPhone, sem câmera de ação (decisão do Eliakim, 2026-10-26). Em 2026-11-19 o Eliakim informou o celular (**iPhone 14 Pro Max**) e que **todos os demais itens já estão disponíveis**.
+
+| Item | Uso | Situação (2026-11-19) |
 |---|---|---|
-| Câmera de ação com GPS (ex.: GoPro) | Configuração principal C1 | Modo linear evita distorção de lente |
-| Suporte rígido de para-choque ou de moto | Fixar a câmera apontada para o pavimento | Quanto mais rígido, menos vibração |
-| Celular com suporte de para-brisa | Configuração C2 (comparação com o artigo) | |
-| Celular para fotos de mão | Configuração C3 (medição de referência) | Se for iPhone Pro, o LiDAR serve para profundidade |
-| Trena de 5 m | Comprimento e largura dos defeitos e das peças | |
-| Régua de alumínio de 3 m | Profundidade de afundamento | Referência das especificações de recebimento |
-| Cunha graduada | Ler a profundidade sob a régua | Pode ser feita de madeira com marcação em mm |
-| Paquímetro | Largura de junta | |
-| Régua graduada de 30 cm ou 50 cm, bem visível | Aparecer nas fotos como escala de conferência | Cor contrastante |
-| Cones e colete | Segurança durante a medição | |
-| Cartões de memória e bateria extra | | |
+| iPhone 14 Pro Max na haste traseira | Configuração principal C1 (proposta: 1,20 m, 55° para trás, 4K30) | Pronto (celular informado) |
+| Haste e alça traseira da moto | Fixar o C1 | Pronto (relato do Eliakim) |
+| Segundo celular com suporte de guidão | Configuração C2 (comparação com o artigo; proposta: 1,20 m, 20°, Full HD) | Pronto (relato do Eliakim) |
+| Celular para fotos de mão | Configuração C3 (medição de referência) | Pronto. O LiDAR do 14 Pro Max serve para profundidade |
+| Aplicativos de gravação e GPS | Gravar vídeo e trilha GPX | Pronto (relato do Eliakim); versões a registrar no Passo 4 |
+| Trena de 5 m | Comprimento e largura dos defeitos e das peças | Pronto |
+| Régua de alumínio de 3 m | Profundidade de afundamento | Pronto |
+| Cunha graduada | Ler a profundidade sob a régua | Pronto |
+| Paquímetro | Largura de junta | Pronto |
+| Régua graduada de 30 ou 50 cm, cor contrastante | Escala de conferência nas fotos | Pronto |
+| Cones e colete | Segurança durante a medição | Pronto |
+| Cartões de memória e bateria extra | Autonomia em campo | Pronto |
+
+Nota: o iPhone não tem cartão de memória. Confirme o espaço livre antes de cada saída.
 
 ### Passo 4. Fixar a configuração da câmera
 
